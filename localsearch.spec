@@ -26,13 +26,13 @@
 
 Name:		localsearch
 Version:	3.12.0
-Release:	%{?beta:0.%{beta}.}1
+Release:	%{?beta:0.%{beta}.}2
 Summary:	Localsearch and metadata extractors
 Group:		Graphical desktop/GNOME
 
 # libtracker-extract is LGPLv2+; the miners are a mix of GPLv2+ and LGPLv2+ code
 License:	GPLv2+ and LGPLv2+
-URL:		https://wiki.gnome.org/Projects/Tracker
+URL:		https://gnome.pages.gitlab.gnome.org/localsearch/
 Source0:	https://download.gnome.org/sources/%{name}/%{url_ver}/%{name}-%{version}%{?beta:.%{beta}}.tar.xz
 
 BuildRequires: a2x
